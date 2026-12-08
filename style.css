@@ -210,3 +210,158 @@
     font-size: 62px;
   }
 }
+
+/* VCC LAB — TEXT-ONLY RESEARCH PROJECTS */
+
+.vcc-research-projects {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 90px 28px 120px;
+  color: #222;
+}
+
+.vcc-project-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.vcc-project-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: #888;
+  margin-bottom: 16px;
+}
+
+.vcc-project-heading h2 {
+  font-size: clamp(48px, 7vw, 90px);
+  font-weight: 650;
+  line-height: 1.05;
+  letter-spacing: -0.06em;
+  margin: 0 0 20px;
+}
+
+.vcc-project-dot {
+  color: #999;
+}
+
+.vcc-project-intro {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+.vcc-project-count {
+  font-size: 12px;
+  color: #888;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.vcc-project-list {
+  border-top: 1px solid #dcdcdc;
+}
+
+.vcc-project {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: 28px;
+  padding: 44px 0 48px;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.vcc-project-number {
+  color: #aaa;
+  font-size: 17px;
+  font-weight: 500;
+  padding-top: 4px;
+}
+
+.vcc-project-content {
+  max-width: 900px;
+  min-width: 0;
+}
+
+.vcc-project-content h3 {
+  font-size: clamp(21px, 2.4vw, 29px);
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: -0.035em;
+  margin: 0 0 7px;
+  word-break: keep-all;
+}
+
+.vcc-project-en-title {
+  font-size: 16px;
+  color: #777;
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+
+.vcc-project-keywords {
+  color: #777;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.8;
+  margin: 0 0 24px;
+}
+
+.vcc-project-ko {
+  color: #383838;
+  font-size: 15px;
+  line-height: 1.9;
+  word-break: keep-all;
+  margin: 0 0 9px;
+}
+
+.vcc-project-en {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .vcc-research-projects {
+    padding: 64px 20px 90px;
+  }
+
+  .vcc-project-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+
+  .vcc-project {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    padding: 34px 0 38px;
+  }
+
+  .vcc-project-content h3 {
+    font-size: 21px;
+  }
+
+  .vcc-project-en-title {
+    font-size: 14px;
+  }
+
+  .vcc-project-keywords {
+    font-size: 11px;
+    margin-bottom: 18px;
+  }
+
+  .vcc-project-ko {
+    font-size: 14px;
+  }
+
+  .vcc-project-en {
+    font-size: 13px;
+  }
+}
